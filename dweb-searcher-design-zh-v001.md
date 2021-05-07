@@ -16,6 +16,9 @@
 - ipfs之外的协议是否有优质内容，如何兼容？
 - 该搜索引擎应该是去中心化的、模块化的。代码和数据开源，便于该引擎能被任何人轻松构建和更改搜索算法。
 
+## metadata格式规范
+- 参考rss2.0, atom, json-feed 的设计, 以json-feed为基础进行扩展，同时提供atom的向后兼容，目前开发暂时命名为rss3
+
 
 ## 参考
 - https://discuss.ipfs.io/t/would-there-be-an-interest-in-an-ipfs-search-engine/8058
@@ -23,3 +26,12 @@
 - https://github.com/orbitdb/orbit-db
 - https://github.com/hypha-network/hypha-desktop
 - https://gitlab.com/ipfs-search/ipfs-search-crawler
+- https://jsonfeed.org/
+- https://jsonfeed.org/version/1
+- https://jsonfeed.org/feed.json
+- https://jsonfeed.org/mappingrssandatom
+- https://zh.wikipedia.org/wiki/Atom_(%E6%A8%99%E6%BA%96)
+- https://validator.w3.org/feed/docs/rss2.html
+- https://www.w3.org/wiki/Atom
+
+
